@@ -11,14 +11,14 @@
 
     window.itemIndex = {
 // FEST CHESTS
-70524: { name: "Decaying Monarch Chest", category: "Other", element: ["plague", "neutral"], allVenues: true, festival: "elemental"},
-70525: { name: "Bone Flower Chest", category: "Other", element: ["plague", "neutral"], allVenues: true, festival: "elemental"},
-70526: { name: "Evolvin' Chest", category: "Other", element: ["plague", "neutral"], allVenues: true, festival: "elemental"},
-70527: { name: "Eye-ssistance Chest", category: "Other", element: ["plague", "neutral"], allVenues: true, festival: "elemental"},
-70528: { name: "Boneyard Scavenger Chest", category: "Other", element: ["plague", "neutral"], allVenues: true, festival: "elemental"},
-70529: { name: "Parasite Blossom Chest", category: "Other", element: ["plague", "neutral"], allVenues: true, festival: "elemental"},
-70530: { name: "Kiss of Rot Chest", category: "Other", element: ["plague", "neutral"], allVenues: true, festival: "elemental"},
-70531: { name: "Carry on, Carrion Chest", category: "Other", element: ["plague", "neutral"], allVenues: true, festival: "elemental"},
+70916: { name: "Memories of Vibrance Chest", category: "Other", element: ["earth", "neutral"], allVenues: true, festival: "elemental"},
+70917: { name: "Awaken Chest", category: "Other", element: ["earth", "neutral"], allVenues: true, festival: "elemental"},
+70918: { name: "Quartz Wanderer Chest", category: "Other", element: ["earth", "neutral"], allVenues: true, festival: "elemental"},
+70919: { name: "When the World Was Whole Chest", category: "Other", element: ["earth", "neutral"], allVenues: true, festival: "elemental"},
+70920: { name: "There Is a Rock in My House Chest", category: "Other", element: ["earth", "neutral"], allVenues: true, festival: "elemental"},
+70921: { name: "My Puns Are Coal-ity Chest", category: "Other", element: ["earth", "neutral"], allVenues: true, festival: "elemental"},
+70922: { name: "Locked Tide Chest", category: "Other", element: ["earth", "neutral"], allVenues: true, festival: "elemental"},
+70923: { name: "Cairnstone Warden Chest", category: "Other", element: ["earth", "neutral"], allVenues: true, festival: "elemental"},
 
 // APPAREL
 268: { name: "Grey Wizard Hat", category: "Apparel", enemies: ["Wandering Surge Priest"] },
@@ -2856,6 +2856,7 @@
 69661: { name: "Ancient Gene Parchment: Bark", category: "Specialty", element: ["earth", "nature", "water"], allVenues: true },
     };
 })();
+
 
 
 
