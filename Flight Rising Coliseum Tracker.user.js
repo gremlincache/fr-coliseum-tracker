@@ -736,29 +736,6 @@ input[type="checkbox"] {
         return (...args) => { clearTimeout(timer); timer = setTimeout(() => fn(...args), ms); };
     }
 
-    ready(() => {
-
-        // Poll for first battle venue and enemy detection
-        // Only needed if a battle hasn't started yet via WS
-        const enemyPoll = setInterval(() => {
-            if (window._game?.enemies?.length > 0) {
-                clearInterval(enemyPoll);
-                currentVenue = window._game.room.stage.venueId ?? currentVenue;
-                localStorage.setItem("fr_coli_currentVenue", currentVenue);
-                currentEnemies = window._game.enemies.map(e => ({
-                    name: e.name.trim(),
-                    element: e.element
-                }));
-                updateUI();
-            }
-        }, 200);
-        // timeout if the enemyPoll for some reason doesn't get populated when a battle starts to ensure it doesn't keep running 
-        setTimeout(() => clearInterval(enemyPoll), 30000);
-
-        injectGCStyles(); buildUI(); updateUI(); applyColumnMode();
-    });
-
-
     // --- UI ELEMENT REFERENCES ---
 
     let gcRoot, gcMainToggle, gcMainPanel, gcVenueText, gcWinsDisplay;
@@ -2476,4 +2453,26 @@ input[type="checkbox"] {
         switchTab(activeSetTabName);
     }
 
+ready(() => {
+
+        // Poll for first battle venue and enemy detection
+        // Only needed if a battle hasn't started yet via WS
+        const enemyPoll = setInterval(() => {
+            if (window._game?.enemies?.length > 0) {
+                clearInterval(enemyPoll);
+                currentVenue = window._game.room.stage.venueId ?? currentVenue;
+                localStorage.setItem("fr_coli_currentVenue", currentVenue);
+                currentEnemies = window._game.enemies.map(e => ({
+                    name: e.name.trim(),
+                    element: e.element
+                }));
+                updateUI();
+            }
+        }, 200);
+        // timeout if the enemyPoll for some reason doesn't get populated when a battle starts to ensure it doesn't keep running 
+        setTimeout(() => clearInterval(enemyPoll), 30000);
+
+        injectGCStyles(); buildUI(); updateUI(); applyColumnMode();
+    });
+    
 })();
