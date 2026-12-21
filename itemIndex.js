@@ -1241,6 +1241,7 @@
 7590: { name: "Sentinel Fish", category: "Food", enemies: ["Sentinel Mith"] },
 7685: { name: "Leaf Insect", category: "Food", element: ["neutral"], allVenues: true },
 7686: { name: "Chameleon", category: "Food", element: ["neutral"], allVenues: true },
+7687: { name: "Living Stones", category: "Food", element: ["neutral"], allVenues: true },
 7688: { name: "Lakebottom Flounder", category: "Food", element: ["neutral"], allVenues: true },
 7884: { name: "Coral Dweller", category: "Food", enemies: ["Wave Sweeper"] },
 7885: { name: "Spotted Stingray", category: "Food", enemies: ["Mantarune"] },
